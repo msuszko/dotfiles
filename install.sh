@@ -6,6 +6,8 @@ mkdir -p \
   $HOME/.config/nvim \
   $HOME/.config/pudb \
   $HOME/.config/alacritty \
+  $HOME/.config/hypr \
+  $HOME/.config/waybar \
   ${GNUPGHOME:-$HOME/.gnupg} \
   $HOME/.config/nvim/lua \
   $HOME/.vim/scripts
@@ -22,6 +24,9 @@ ln -sf $dotfiles_dir/.config/starship.toml $HOME/.config/starship.toml
 ln -sf $dotfiles_dir/gpg.conf ${GNUPGHOME:-$HOME/.gnupg}/gpg.conf
 ln -sf $dotfiles_dir/.config/alacritty/alacritty.toml $HOME/.config/alacritty/alacritty.toml
 ln -sf $dotfiles_dir/.config/ghostty/config $HOME/.config/ghostty/config
+ln -sf $dotfiles_dir/.config/hypr/hyprland.lua $HOME/.config/hypr/hyprland.lua
+ln -sf $dotfiles_dir/.config/waybar/config.jsonc $HOME/.config/waybar/config.jsonc
+ln -sf $dotfiles_dir/.config/waybar/style.css $HOME/.config/waybar/style.css
 
 # Install vim-plug
 if [ ! -f ~/.vim/autoload/plug.vim ]

@@ -1,0 +1,14 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 28,
+    "modules-left": ["hyprland/workspaces", "hyprland/window"],
+    "modules-right": ["pulseaudio", "network", "cpu", "temperature", "battery", "clock", "tray"],
+    "clock": { "format": "{:%a %d %b %H:%M}" },
+    "cpu": { "format": "cpu {usage}%" },
+    "temperature": { "format": "{temperatureC}°C" },
+    "battery": { "format": "bat {capacity}%" },
+    "pulseaudio": { "format": "vol {volume}%", "on-click": "pavucontrol" },
+    "network": { "format-wifi": "{essid}", "format-ethernet": "eth", "format-disconnected": "offline" },
+    "hyprland/window": { "max-length": 60 }
+}

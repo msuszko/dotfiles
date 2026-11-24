@@ -1,0 +1,5 @@
+* { font-family: "DejaVuSansM Nerd Font"; font-size: 13px; }
+window#waybar { background: #1e1e1e; color: #d0d0d0; }
+#workspaces button { padding: 0 6px; color: #888; }
+#workspaces button.active { color: #fff; background: #3a3a3a; }
+#cpu, #temperature, #battery, #pulseaudio, #network, #clock, #tray { padding: 0 8px; }
