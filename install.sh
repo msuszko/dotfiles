@@ -25,6 +25,7 @@ ln -sf $dotfiles_dir/gpg.conf ${GNUPGHOME:-$HOME/.gnupg}/gpg.conf
 ln -sf $dotfiles_dir/.config/alacritty/alacritty.toml $HOME/.config/alacritty/alacritty.toml
 ln -sf $dotfiles_dir/.config/ghostty/config $HOME/.config/ghostty/config
 ln -sf $dotfiles_dir/.config/hypr/hyprland.lua $HOME/.config/hypr/hyprland.lua
+ln -sf $dotfiles_dir/.config/hypr/brightness.sh $HOME/.config/hypr/brightness.sh
 ln -sf $dotfiles_dir/.config/waybar/config.jsonc $HOME/.config/waybar/config.jsonc
 ln -sf $dotfiles_dir/.config/waybar/style.css $HOME/.config/waybar/style.css
 
