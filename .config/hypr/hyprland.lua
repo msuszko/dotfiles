@@ -23,7 +23,11 @@
 
 -- See https://wiki.hypr.land/configuring/core/monitors/
 hl.monitor({ output = "eDP-1", mode = "3840x2160@60", position = "0x1268",  scale = 2 })
+-- The laptop stays fixed; each external monitor is placed around it (negative x = left of laptop).
+-- Iiyama desk: laptop on the left
 hl.monitor({ output = "DP-2",  mode = "3840x2160@60", position = "1920x0",  scale = 1 })
+-- Dell desk: mirror image, laptop on the right (listed after DP-2 so it wins if Dell is on DP-2)
+hl.monitor({ output = "desc:Dell Inc. DELL U4320Q HVZQC23", mode = "3840x2160@60", position = "-3840x0", scale = 1 })
 hl.monitor({ output = "",      mode = "preferred",    position = "auto",    scale = 1 }) -- fallback
 
 
@@ -245,7 +249,7 @@ hl.config({
         kb_layout  = "pl",
         kb_variant = "",
         kb_model   = "",
-        kb_options = "",
+        kb_options = "ctrl:nocaps", -- CapsLock acts as left Ctrl on all keyboards
         kb_rules   = "",
 
         follow_mouse = 1,
