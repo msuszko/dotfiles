@@ -4,7 +4,11 @@ theme = iTerm2 Tango Light
 clipboard-read = allow
 clipboard-write = allow
 # copy on select to both selection and system clipboard
-copy-on-select = clipboard
+# (since 1.4 `clipboard` means system clipboard only; `both` sets PRIMARY too)
+copy-on-select = both
+# middle click pastes the system CLIPBOARD, same as the tmux binding, so text
+# copied in tmux or TUIs (OSC 52 / wl-copy, CLIPBOARD only) pastes too
+middle-click-action = clipboard-paste
 # strip trailing spaces when copying; confirm-free multi-line paste
 clipboard-trim-trailing-spaces = true
 clipboard-paste-protection = false
