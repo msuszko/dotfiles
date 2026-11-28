@@ -71,6 +71,9 @@ hl.env("LIBVA_DRIVER_NAME", "nvidia")
 hl.env("__GLX_VENDOR_LIBRARY_NAME", "nvidia")
 hl.env("NVD_BACKEND", "direct")
 hl.env("ELECTRON_OZONE_PLATFORM_HINT", "auto")
+
+-- systemd user ssh-agent.socket, so apps launched from Hyprland (keepassxc) see it
+hl.env("SSH_AUTH_SOCK", (os.getenv("XDG_RUNTIME_DIR") or ("/run/user/" .. (os.getenv("UID") or "1000"))) .. "/ssh-agent.socket")
 hl.config({
     xwayland = { force_zero_scaling = true }, -- XWayland apps render at 1x, no blurry upscaling
     cursor   = { no_hardware_cursors = true },
